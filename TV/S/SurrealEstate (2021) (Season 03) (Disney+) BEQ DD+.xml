@@ -804,29 +804,29 @@
   <filter name="PEQ_1_1" addr="8280">
     <freq>20.0</freq>
     <q>0.75</q>
-    <boost>8.7</boost>
+    <boost>9.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0004417698531114,-1.998640279146476,0.998201334708927,1.9986411729916933,-0.9986422107168208,</dec>
-    <hex>0x3f800e7a,0xbfffd372,0x3f7f8a1f,0x3fffd379,0xbf7fa704,</hex>
+    <dec>1.0004573406993695,-1.9986519291705869,0.9981974631205194,1.9986528565132071,-0.998653876477269,</dec>
+    <hex>0x3f800efc,0xbfffd3d4,0x3f7f89de,0x3fffd3db,0xbf7fa7c8,</hex>
   </filter>
   <filter name="PEQ_1_2" addr="8285">
     <freq>20.0</freq>
     <q>0.75</q>
-    <boost>8.7</boost>
+    <boost>9.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0004417698531114,-1.998640279146476,0.998201334708927,1.9986411729916933,-0.9986422107168208,</dec>
-    <hex>0x3f800e7a,0xbfffd372,0x3f7f8a1f,0x3fffd379,0xbf7fa704,</hex>
+    <dec>1.0004573406993695,-1.9986519291705869,0.9981974631205194,1.9986528565132071,-0.998653876477269,</dec>
+    <hex>0x3f800efc,0xbfffd3d4,0x3f7f89de,0x3fffd3db,0xbf7fa7c8,</hex>
   </filter>
   <filter name="PEQ_1_3" addr="8290">
     <freq>31.0</freq>
     <q>2.6</q>
-    <boost>-1.9</boost>
+    <boost>-2.1</boost>
     <type>PK</type>
     <bypass>0</bypass>
-    <dec>0.999914516458398,-1.9991257080024925,0.9992153063704385,1.9991257080024925,-0.9991298228288366,</dec>
-    <hex>0x3f7ffa66,0xbfffe35a,0x3f7fcc93,0x3fffe35a,0xbf7fc6f9,</hex>
+    <dec>0.9999054769503917,-1.9991156362812432,0.9992142741364649,1.9991156362812432,-0.9991197510868568,</dec>
+    <hex>0x3f7ff9ce,0xbfffe305,0x3f7fcc82,0x3fffe305,0xbf7fc650,</hex>
   </filter>
   <filter name="PEQ_1_4" addr="8295">
     <freq>90.0</freq>
@@ -894,29 +894,29 @@
   <filter name="PEQ_2_1" addr="8330">
     <freq>20.0</freq>
     <q>0.75</q>
-    <boost>8.7</boost>
+    <boost>9.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0004417698531114,-1.998640279146476,0.998201334708927,1.9986411729916933,-0.9986422107168208,</dec>
-    <hex>0x3f800e7a,0xbfffd372,0x3f7f8a1f,0x3fffd379,0xbf7fa704,</hex>
+    <dec>1.0004573406993695,-1.9986519291705869,0.9981974631205194,1.9986528565132071,-0.998653876477269,</dec>
+    <hex>0x3f800efc,0xbfffd3d4,0x3f7f89de,0x3fffd3db,0xbf7fa7c8,</hex>
   </filter>
   <filter name="PEQ_2_2" addr="8335">
     <freq>20.0</freq>
     <q>0.75</q>
-    <boost>8.7</boost>
+    <boost>9.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0004417698531114,-1.998640279146476,0.998201334708927,1.9986411729916933,-0.9986422107168208,</dec>
-    <hex>0x3f800e7a,0xbfffd372,0x3f7f8a1f,0x3fffd379,0xbf7fa704,</hex>
+    <dec>1.0004573406993695,-1.9986519291705869,0.9981974631205194,1.9986528565132071,-0.998653876477269,</dec>
+    <hex>0x3f800efc,0xbfffd3d4,0x3f7f89de,0x3fffd3db,0xbf7fa7c8,</hex>
   </filter>
   <filter name="PEQ_2_3" addr="8340">
     <freq>31.0</freq>
     <q>2.6</q>
-    <boost>-1.9</boost>
+    <boost>-2.1</boost>
     <type>PK</type>
     <bypass>0</bypass>
-    <dec>0.999914516458398,-1.9991257080024925,0.9992153063704385,1.9991257080024925,-0.9991298228288366,</dec>
-    <hex>0x3f7ffa66,0xbfffe35a,0x3f7fcc93,0x3fffe35a,0xbf7fc6f9,</hex>
+    <dec>0.9999054769503917,-1.9991156362812432,0.9992142741364649,1.9991156362812432,-0.9991197510868568,</dec>
+    <hex>0x3f7ff9ce,0xbfffe305,0x3f7fcc82,0x3fffe305,0xbf7fc650,</hex>
   </filter>
   <filter name="PEQ_2_4" addr="8345">
     <freq>90.0</freq>
@@ -1418,11 +1418,11 @@
     <beq_title>SurrealEstate</beq_title>
     <beq_alt_title />
     <beq_sortTitle>surrealestate</beq_sortTitle>
-    <beq_year>2017</beq_year>
-    <beq_spectrumURL>https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/SurrealEstate/SurrealEstate%20S02E01-10%20(2017)%20DD%2B%205.1hm.jpg</beq_spectrumURL>
-    <beq_pvaURL>https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/SurrealEstate/SurrealEstate%20S02E01-10%20(2017)%20DD%2B%205.1.jpg</beq_pvaURL>
+    <beq_year>2021</beq_year>
+    <beq_spectrumURL>https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/SurrealEstate/SurrealEstate%20S03E01-10%20(2017)%20DD%2B%205.1hm.jpg</beq_spectrumURL>
+    <beq_pvaURL>https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/SurrealEstate/SurrealEstate%20S03E01-10%20(2017)%20DD%2B%205.1.jpg</beq_pvaURL>
     <beq_edition />
-    <beq_season>02</beq_season>
+    <beq_season>03</beq_season>
     <beq_note />
     <beq_warning />
     <beq_gain />
